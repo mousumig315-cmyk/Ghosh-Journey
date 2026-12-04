@@ -23,6 +23,20 @@ MechJourney is a complete, responsive academic platform built with **HTML5, CSS3
 
 ---
 
+## Cloud Deployment (24×7 Live from GitHub — Free on Render.com)
+
+> **Why not GitHub Pages?** GitHub Pages only hosts static HTML/CSS/JS files and cannot run backend login, database, file uploads, or chat servers. Use **Render.com** (or Railway / Fly.io) connected to your GitHub repo instead.
+
+1. Push this project folder to your GitHub repository (`git add . && git commit -m "Add cloud Node.js server" && git push`).
+2. Go to **[render.com](https://render.com)** → Sign in with **GitHub** → Click **New + → Web Service** (or **Blueprint** to auto-read `render.yaml`).
+3. Select your repository and verify:
+   - **Runtime:** `Node`
+   - **Build Command:** *(leave empty)*
+   - **Start Command:** `node server.js`
+4. Click **Deploy Web Service** — your full-stack website (including Admin, Student Login, PDFs, 1-to-1 Chat, Voice Notes, WebRTC Calls, Communities, and Analytics) will be live at `https://<your-app>.onrender.com`!
+
+---
+
 ## Single Administrator Access
 
 Only **one** administrator account exists (Subham Ghosh), separated from regular student accounts:
